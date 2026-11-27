@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+*.swp
+*.swo
+mnist_sample.png
